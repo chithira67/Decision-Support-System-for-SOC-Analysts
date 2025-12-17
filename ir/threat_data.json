@@ -1,0 +1,23 @@
+[
+  {
+    "id": "T1110",
+    "name": "Brute Force",
+    "category": "Credential Access",
+    "description": "Adversaries attempt to guess passwords by systematically trying many combinations.",
+    "mitigation": [
+      "Enable multi-factor authentication (MFA)",
+      "Implement account lockout policies",
+      "Rate-limit authentication attempts"
+    ]
+  },
+  {
+    "id": "T1046",
+    "name": "Network Service Scanning",
+    "category": "Discovery",
+    "description": "Adversaries scan networks to identify open ports and services.",
+    "mitigation": [
+      "Use firewalls to restrict access",
+      "Monitor for unusual scanning activity"
+    ]
+  }
+]
