@@ -2,6 +2,7 @@ import streamlit as st
 import requests
 import json
 import pandas as pd
+import os
 
 st.set_page_config(
     page_title="SOC Incident Response",
@@ -52,7 +53,10 @@ with st.sidebar:
     st.markdown("### ⚙️ Configuration")
     st.divider()
     api_key = st.text_input("API Key", value="SECRET_API_KEY", type="password")
-    api_url = st.text_input("API URL", value="http://localhost:8000")
+    
+    # Use environment variable or input field
+    default_api_url = os.getenv("API_URL", "http://localhost:8000")
+    api_url = st.text_input("API URL", value=default_api_url)
     st.divider()
     
     st.markdown("### 📋 Analysis Mode")
