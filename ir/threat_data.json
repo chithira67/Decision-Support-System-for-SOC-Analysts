@@ -3,21 +3,112 @@
     "id": "T1110",
     "name": "Brute Force",
     "category": "Credential Access",
-    "description": "Adversaries attempt to guess passwords by systematically trying many combinations.",
+    "description": "Adversaries attempt to guess passwords by systematically trying many combinations. This is commonly seen in SSH, RDP, and web application login attempts.",
     "mitigation": [
       "Enable multi-factor authentication (MFA)",
       "Implement account lockout policies",
-      "Rate-limit authentication attempts"
-    ]
+      "Rate-limit authentication attempts",
+      "Use strong password policies",
+      "Monitor failed login attempts"
+    ],
+    "detection_signatures": ["failed login", "authentication failure", "invalid user"]
   },
   {
     "id": "T1046",
     "name": "Network Service Scanning",
     "category": "Discovery",
-    "description": "Adversaries scan networks to identify open ports and services.",
+    "description": "Adversaries scan networks to identify open ports and services for reconnaissance and vulnerability discovery.",
     "mitigation": [
       "Use firewalls to restrict access",
-      "Monitor for unusual scanning activity"
-    ]
+      "Monitor for unusual scanning activity",
+      "Implement network segmentation",
+      "Deploy IDS/IPS solutions",
+      "Block suspicious IP ranges"
+    ],
+    "detection_signatures": ["port scan", "network scan", "nmap"]
+  },
+  {
+    "id": "T1078",
+    "name": "Valid Accounts",
+    "category": "Defense Evasion",
+    "description": "Adversaries use legitimate user accounts to gain access to systems, making detection difficult.",
+    "mitigation": [
+      "Implement least privilege access",
+      "Monitor privileged account activity",
+      "Review account permissions regularly",
+      "Enable account lockout after failed attempts",
+      "Monitor unusual login times and locations"
+    ],
+    "detection_signatures": ["unauthorized access", "privilege escalation", "sudo"]
+  },
+  {
+    "id": "T1190",
+    "name": "Exploit Public-Facing Application",
+    "category": "Initial Access",
+    "description": "Adversaries exploit vulnerabilities in public-facing applications to gain initial access to a network.",
+    "mitigation": [
+      "Keep applications patched and updated",
+      "Use Web Application Firewall (WAF)",
+      "Implement input validation",
+      "Monitor for exploit attempts",
+      "Perform regular security assessments"
+    ],
+    "detection_signatures": ["exploit", "vulnerability", "sql injection", "xss"]
+  },
+  {
+    "id": "T1566",
+    "name": "Phishing",
+    "category": "Initial Access",
+    "description": "Adversaries send crafted messages (emails, messages) to trick users into divulging information or executing malware.",
+    "mitigation": [
+      "Implement email filtering",
+      "User security awareness training",
+      "Enable email authentication (SPF, DKIM, DMARC)",
+      "Block suspicious attachments",
+      "Monitor email gateway logs"
+    ],
+    "detection_signatures": ["phishing", "malicious attachment", "suspicious email"]
+  },
+  {
+    "id": "T1036",
+    "name": "Masquerading",
+    "category": "Defense Evasion",
+    "description": "Adversaries modify file names, extensions, or properties to evade detection and execution restrictions.",
+    "mitigation": [
+      "Monitor file system changes",
+      "Implement file integrity monitoring",
+      "Restrict file execution permissions",
+      "Monitor process execution",
+      "Use endpoint detection and response (EDR)"
+    ],
+    "detection_signatures": ["masquerading", "suspicious executable", "fake extension"]
+  },
+  {
+    "id": "T1071",
+    "name": "Application Layer Protocol",
+    "category": "Command and Control",
+    "description": "Adversaries communicate with compromised systems using application layer protocols like HTTP/HTTPS to evade network controls.",
+    "mitigation": [
+      "Monitor outbound traffic patterns",
+      "Implement DNS filtering",
+      "Use proxy and log all traffic",
+      "Block known malicious domains",
+      "Monitor DNS queries for anomalies"
+    ],
+    "detection_signatures": ["unusual outbound traffic", "command and control", "c2"]
+  },
+  {
+    "id": "T1486",
+    "name": "Data Encrypted for Impact",
+    "category": "Impact",
+    "description": "Adversaries encrypt data and systems to render them inaccessible, typically demanding ransom (ransomware).",
+    "mitigation": [
+      "Implement regular backups",
+      "Test backup restoration regularly",
+      "Disable unnecessary file sharing",
+      "Monitor for suspicious encryption activity",
+      "Implement file access controls"
+    ],
+    "detection_signatures": ["ransomware", "encryption", "file encrypted", "bitcoin wallet"]
   }
 ]

@@ -3,31 +3,14 @@ from collections import defaultdict
 
 
 class ThreatAnalysisAgent:
-    """
-    Threat Analysis Agent
-    ---------------------
-    Responsibility:
-    - Analyze structured logs
-    - Detect potential attack patterns
-    - Assign severity and confidence
-    """
-
     def __init__(self):
-        # Thresholds for detecting suspicious behavior
         self.failed_login_threshold = 5
-
-        # Temporary in-memory tracking (simulated)
         self.failed_login_counter = defaultdict(int)
 
     def analyze_event(self, structured_log: Dict) -> Dict:
-        """
-        Analyze a single structured log event.
-        """
-
         ip = structured_log.get("ip_address")
         event_type = structured_log.get("event_type")
 
-        # Default response
         analysis_result = {
             "attack_detected": False,
             "attack_type": None,
@@ -57,13 +40,8 @@ class ThreatAnalysisAgent:
         return analysis_result
 
     def analyze_batch(self, structured_logs: List[Dict]) -> List[Dict]:
-        """
-        Analyze multiple log entries (batch mode).
-        """
         results = []
-
         for log in structured_logs:
             result = self.analyze_event(log)
             results.append(result)
-
         return results

@@ -2,3 +2,43 @@ Failed login attempt from IP 192.168.1.10
 Failed login attempt from IP 192.168.1.10
 User admin login failed
 Multiple failed login attempts detected
+SSH connection from 192.168.1.15 port 22 authentication failure
+Invalid user attempt from 203.0.113.45
+sshd[1234]: Failed password for invalid user admin from 192.168.1.20
+Failed login attempt from IP 192.168.1.25 - unauthorized access
+Port scanning activity detected from 10.0.0.50
+Network service scanning detected from 172.16.0.5
+HTTP request with suspicious SQL injection payload detected
+Unauthorized access attempt to database from 192.168.0.100
+Firewall blocked port scan from 203.0.113.100 on port 445
+FTP connection failed authentication from 198.51.100.50
+Failed RDP login attempt from 192.168.1.200
+Multiple failed login attempts from 192.168.1.30 to root account
+nginx: access denied to /admin from 203.0.113.75
+Apache: authentication failure for user 'test' from 192.168.1.40
+Failed SMTP authentication from 192.168.100.1
+SSH brute force detected from 192.168.1.50 - 50 failed attempts in 5 minutes
+Suspicious executable downloaded and executed on workstation
+Malware signature detected: Trojan.Generic in /tmp/suspicious_file
+File integrity check failed - system files modified
+Unusual outbound connection to known C2 server 203.0.113.200:4444
+DNS query for known malicious domain detected: malware-domain.com
+Process execution from temporary directory detected
+Ransomware behavior detected - mass file encryption on C: drive
+Backup service corrupted - possible ransomware impact
+Privilege escalation attempt detected - user 'john' attempted sudo without authorization
+SSH key authentication failed multiple times from 192.168.1.60
+Certificate validation failed for HTTPS connection
+Suspicious PowerShell script execution detected
+Registry modification detected - security settings altered
+Service disabled unexpectedly - Windows Defender
+Scheduled task created with suspicious name and executable
+DLL injection attempt detected in running process
+Buffer overflow attempt detected in network packet
+Zero-day exploit signature matched in web application logs
+Phishing email with malicious attachment delivered to 5 users
+Email gateway detected spoofed sender address
+Exfiltration of customer database detected - 10GB transferred to external IP
+DHCP starvation attack detected - ARP spoofing patterns identified
+Man-in-the-middle attack attempt detected on internal network
+BGP hijacking attempt detected on edge router
