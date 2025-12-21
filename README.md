@@ -1,4 +1,5 @@
-# AI Cybersecurity Incident Response Assistant
+# Decision Support System for SOC Analysts
+
 
 A multi-agent system for automated threat detection and incident response.
 
